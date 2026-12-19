@@ -1,0 +1,3 @@
+# The upstream files are kept byte for byte (patch-engine.mjs checks their SHA-256),
+# so git must never change their line endings.
+upstream/** -text

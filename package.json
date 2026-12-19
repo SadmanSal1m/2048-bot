@@ -1,0 +1,24 @@
+{
+  "name": "2048-bot",
+  "version": "1.0.0",
+  "description": "Plays 2048 in Chrome; macroxue's 2048 engine, built for Windows, chooses every move.",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SadmanSal1m/2048-bot.git"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "node engine/build.mjs && node tools/build-exe.mjs",
+    "build:exe": "node tools/build-exe.mjs",
+    "test": "node bot/test-rules.mjs && node engine/test-move-table.mjs",
+    "test:sites": "node bot/test-sites.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "postject": "1.0.0-alpha.6"
+  }
+}

@@ -1,0 +1,5 @@
+# Text files keep LF line endings on every platform; Windows batch files need CRLF (cmd.exe misreads labels without it).
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.bat text eol=crlf
+# engine/upstream is byte-for-byte upstream (its SHA-256 hashes are checked): see engine/.gitattributes.

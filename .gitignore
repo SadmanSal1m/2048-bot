@@ -1,0 +1,14 @@
+# Build output: dist\2048-bot.exe and dist\2048-engine.exe (build.cmd), and the bot's bundle (tools/build-exe.mjs).
+/dist/
+/build/
+/node_modules/
+
+# Made while the bot runs from source: Chrome profiles and logs.
+/chrome-profile*/
+/bot/runs/
+
+# Working files from the research phase (scratch scripts, screenshots, a third-party DLL): not part of the project.
+/from-swarm/
+
+# Crash dumps that Git Bash tools leave in the working folder.
+*.stackdump
